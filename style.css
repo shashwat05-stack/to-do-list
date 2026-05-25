@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap');
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Body */
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Container */
+body > * {
+    text-align: center;
+}
+
+h1 {
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+/* Card Layout */
+body {
+    flex-direction: column;
+}
+
+/* Input + Button */
+#todo-input {
+    padding: 10px;
+    width: 250px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    margin-bottom: 10px;
+}
+
+#add-btn {
+    padding: 10px 15px;
+    border: none;
+    background: #00c9a7;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: 0.3s;
+}
+
+#add-btn:hover {
+    background: #00a88f;
+}
+
+/* Todo List */
+#todo-list {
+    list-style: none;
+    margin-top: 20px;
+    width: 300px;
+}
+
+/* Each Task */
+li {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+}
+
+/* Checkbox */
+li input[type="checkbox"] {
+    transform: scale(1.2);
+}
+
+/* Text */
+li span {
+    flex: 1;
+    text-align: left;
+    margin: 0 10px;
+    word-break: break-word;
+}
+
+/* Delete Button */
+li button {
+    background: #ff4b5c;
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+li button:hover {
+    background: #e63946;
+}
+
+/* Smooth animations */
+li {
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+li:hover {
+    transform: scale(1.02);
+}
